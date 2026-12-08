@@ -109,3 +109,12 @@ This project is independent research into Apple Neural Engine architecture. It u
 ## License
 
 MIT — see [LICENSE](LICENSE)
+
+## Pino E2E Verification — Dark Accent Card
+
+This note records the Pino end-to-end verification of the dark-mode status banner. The banner renders as a high-contrast dark slate card with emerald and indigo accents, and was generated as a 640x360 PNG preview during the E2E run.
+
+- Status: verified
+- Theme: dark (slate background)
+- Accents: emerald + indigo
+- Preview: 640x360 PNG card

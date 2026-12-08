@@ -11,6 +11,7 @@ A from-scratch implementation of transformer training (forward + backward pass) 
 - 6 ANE kernel dispatches per training step
 - All forward and backward dx passes on ANE, dW gradients on CPU (Accelerate cblas)
 - Adam optimizer, gradient accumulation, checkpoint/resume
+- Blocker run (03744)
 
 ## Architecture
 
